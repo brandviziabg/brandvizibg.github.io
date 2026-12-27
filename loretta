@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loretta Art Music | Пророчества и история</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;800&amp;family=Alegreya+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:#ffc27a}a:hover{color:#ffd27d}</style>
+</head>
+<body>
+
+<div style="background:#241a52;color:#fff4dc;font-family:'Alegreya Sans',sans-serif;font-size:19px;line-height:1.6">
+<div style="max-width:1080px;margin:0 auto;padding:0 24px">
+<header style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding:24px 0"><strong>Loretta Art Music</strong><a href="#videos" style="min-height:44px">Видеа</a></header>
+<section style="display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding:32px 0 40px">
+<div style="flex:1 1 420px;max-width:760px;margin:0 auto;text-align:center">
+<h1 style="font-family:Alegreya,serif;font-weight:800;font-size:60px;line-height:1.08;margin:0 0 24px">Пророчествата през погледа на историята</h1>
+<p style="margin:0 auto 32px;max-width:520px">Древни текстове, забравени цивилизации и предсказания, разказани ясно и на български.</p>
+<a href="https://www.youtube.com/@lorettaartmusic?sub_confirmation=1" style="display:inline-block;background:#ffc27a;color:#241a52;border-radius:40px 8px;padding:14px 28px;font-weight:700;text-decoration:none">Абонирайте се в YouTube</a>
+</div>
+</section>
+</div>
+<svg viewBox="0 0 1200 640" role="img" aria-label="Сюрреалистичен пейзаж: луна с око, врата в морето, стълба в небето, летяща книга и плаваща колона" style="display:block;width:100%;background:#241a52">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241a52"></stop><stop offset=".55" stop-color="#b0527a"></stop><stop offset="1" stop-color="#ffc27a"></stop></linearGradient><radialGradient id="moon" cx=".35" cy=".35"><stop offset="0" stop-color="#fffbe8"></stop><stop offset="1" stop-color="#e9b98f"></stop></radialGradient></defs>
+<path fill="url(#sky)" d="M0 0H1200V460H0z"></path>
+<path fill="#123f55" d="M0 450Q300 430 600 450T1200 445V640H0z"></path>
+<path stroke="#7fc4bd" stroke-width="3" fill="none" opacity=".6" d="M80 500h190M420 545h260M820 505h220M150 600h320M760 590h300"></path>
+<circle cx="850" cy="180" r="130" fill="url(#moon)"></circle><path fill="#fff" d="M765 180Q850 110 935 180Q850 250 765 180z"></path><circle cx="850" cy="180" r="38" fill="#1f7a78"></circle><circle cx="850" cy="180" r="17" fill="#140f30"></circle><circle cx="862" cy="168" r="7" fill="#fff"></circle>
+<path stroke="#e9b98f" stroke-width="7" stroke-linecap="round" fill="none" d="M850 312q-12 40 4 70"></path><circle cx="856" cy="410" r="9" fill="#e9b98f"></circle>
+<path fill="#ffe9a8" d="M245 285h100v190H245z"></path><path fill="#8c2f4b" d="M345 285l62 24v190l-62-24z"></path><path fill="none" stroke="#3a1c3d" stroke-width="10" d="M240 475V280h110v195"></path><circle cx="394" cy="398" r="5" fill="#ffe9a8"></circle><path fill="#ffe9a8" opacity=".35" d="M245 475h100l80 165H170z"></path>
+<path fill="#f6e7d0" d="M520 420h90v-35h60v-35h55v-33h50v-31h44v-28h38v-25h30v14h-30v25h-38v28h-44v31h-50v33h-55v35h-60v35h-90z" opacity=".9"></path>
+<g transform="rotate(-9 470 170)"><path fill="#fff4dc" d="M360 140q55-30 110 5q55-35 110-5v80q-55-28-110 7q-55-35-110-7z"></path><path stroke="#8c2f4b" stroke-width="3" fill="none" d="M470 145v82M385 160q35-12 62 3M385 182q35-12 62 3M493 163q30-15 62-3M493 185q30-15 62-3"></path></g>
+<path stroke="#fff4dc" stroke-width="5" fill="none" d="M600 110q18-18 32 0q14-18 32 0M660 60q12-12 22 0q10-12 22 0M300 95q14-14 26 0q12-14 26 0"></path>
+<path fill="#4a2a4f" d="M990 390q90-30 170 0q-30 25-55 80q-20-15-30 20q-30-60-85-100z"></path><path fill="#f6e7d0" d="M1045 385V270h40v115zM1030 270h70v-18h-70z"></path>
+<ellipse cx="1065" cy="560" rx="70" ry="9" fill="#08202c" opacity=".6"></ellipse>
+</svg>
+<section id="videos" style="background:linear-gradient(#123f55,#1c2a55);color:#241a52;padding:80px 24px 96px">
+<div style="max-width:1080px;margin:0 auto">
+<h2 style="font-family:Alegreya,serif;font-size:40px;margin:0 0 40px;color:#fff4dc;text-align:center">Започнете оттук</h2>
+<div style="display:flex;flex-wrap:wrap;gap:32px">
+<article style="flex:1 1 280px;box-sizing:border-box;padding:40px 32px;text-align:center;background:#f6e7d0;border-radius:160px 160px 8px 8px;transform:rotate(-2deg);box-shadow:14px 22px 0 rgba(8,20,40,.45)"><h3 style="font-family:Alegreya,serif;font-size:27px;line-height:1.25"><a href="https://www.youtube.com/@lorettaartmusic/search?query=%D0%BF%D1%80%D0%BE%D1%80%D0%BE%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B0" style="color:#241a52">Библейски пророчества за края</a></h3><p>Тимотей, Даниил, Матей, Лука и Откровението.</p></article>
+<article style="flex:1 1 280px;box-sizing:border-box;padding:40px 32px;text-align:center;background:#ffd9b0;border-radius:8px 90px 8px 90px;transform:rotate(1.5deg);box-shadow:14px 22px 0 rgba(8,20,40,.45)"><h3 style="font-family:Alegreya,serif;font-size:27px;line-height:1.25"><a href="https://www.youtube.com/@lorettaartmusic/search?query=%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D0%BF%D0%B8%D1%81%D0%BC%D0%B5%D0%BD%D0%BE%D1%81%D1%82" style="color:#241a52">Дунавската протописменост</a></h3><p>Знаците от древните култури по Дунав и въпросите около тях.</p></article>
+<article style="flex:1 1 280px;box-sizing:border-box;padding:40px 32px;text-align:center;background:#d5ece4;border-radius:90px 8px 90px 8px;transform:rotate(-1deg);box-shadow:14px 22px 0 rgba(8,20,40,.45)"><h3 style="font-family:Alegreya,serif;font-size:27px;line-height:1.25"><a href="https://www.youtube.com/@lorettaartmusic/videos" style="color:#241a52">Всички видеа</a></h3><p>Разгледайте всичко, публикувано в канала.</p></article>
+</div>
+</div>
+</section>
+<section style="max-width:720px;margin:0 auto;padding:88px 24px;text-align:center">
+<h2 style="font-family:Alegreya,serif;font-size:40px;line-height:1.2;margin:0 0 16px">Какво казват източниците?</h2>
+<p style="margin:0 0 32px">Гледайте, сравнявайте и споделете мнението си в коментарите.</p>
+<a href="https://www.youtube.com/@lorettaartmusic" style="display:inline-block;border:2px solid #ffc27a;padding:12px 28px;font-weight:700;text-decoration:none">Към канала</a>
+<h3 style="font-family:Alegreya,serif;font-size:27px;margin:56px 0 16px">Последвайте ме</h3>
+<a href="https://www.linkedin.com/in/brand-art-vision-vision-0566071b6/" target="_blank" rel="noopener" style="display:inline-block;background:#0a66c2;color:#fff;margin:4px;padding:10px 22px;border-radius:24px 6px;font-weight:700;text-decoration:none">Моят LinkedIn профил</a>
+<a href="https://www.instagram.com/dimitrova_lora/" target="_blank" rel="noopener" style="display:inline-block;background:#b0246f;color:#fff;margin:4px;padding:10px 22px;border-radius:24px 6px;font-weight:700;text-decoration:none">Моят Instagram</a>
+<a href="https://www.tiktok.com/@lorettaartmusic" target="_blank" rel="noopener" style="display:inline-block;background:#000;color:#fff;margin:4px;padding:10px 22px;border-radius:24px 6px;font-weight:700;text-decoration:none">Моят TikTok</a>
+<a href="https://www.facebook.com/365DniShtastie" target="_blank" rel="noopener" style="display:inline-block;background:#1358c9;color:#fff;margin:4px;padding:10px 22px;border-radius:24px 6px;font-weight:700;text-decoration:none">Моят Facebook</a>
+<h3 style="font-family:Alegreya,serif;font-size:27px;margin:56px 0 16px">Споделете канала</h3>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.youtube.com%2F%40lorettaartmusic" target="_blank" rel="noopener" style="display:inline-block;background:#0a66c2;color:#fff;margin:4px;padding:10px 22px;border-radius:24px 6px;font-weight:700;text-decoration:none">LinkedIn</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.youtube.com%2F%40lorettaartmusic" target="_blank" rel="noopener" style="display:inline-block;background:#1358c9;color:#fff;margin:4px;padding:10px 22px;border-radius:24px 6px;font-weight:700;text-decoration:none">Facebook</a>
+<a href="https://www.tiktok.com/" target="_blank" rel="noopener" style="display:inline-block;background:#000;color:#fff;margin:4px;padding:10px 22px;border-radius:24px 6px;font-weight:700;text-decoration:none">TikTok</a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener" style="display:inline-block;background:#b0246f;color:#fff;margin:4px;padding:10px 22px;border-radius:24px 6px;font-weight:700;text-decoration:none">Instagram</a>
+</div>
+<p style="margin:16px 0 0">За TikTok и Instagram копирайте този адрес и го поставете в публикация:<br><strong style="user-select:all">https://www.youtube.com/@lorettaartmusic</strong></p>
+</section>
+</div>
+</body>
+</html>
